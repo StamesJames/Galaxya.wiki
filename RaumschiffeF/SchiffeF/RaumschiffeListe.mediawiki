@@ -1,0 +1,111 @@
+= Liste von Raumschiffen =
+
+== KriegsSchiffe ==
+
+=== Jäger (sehr schnelles ein personen Schiff für dockfights) ===
+
+* [[ AsgardianForcesCrow ]] Ein kleiner wendiger Jäger.
+
+=== Fregatten (sehr Kleine Kriegsschiffe) ===
+
+* [[ AsgardianForcesHugin]]
+
+* [[ AsgardianForcesMunin ]]
+
+=== Korvette (kleines Kriegsschiff) ===
+
+* [[ AsgardianForcesGeri ]]
+
+* [[ AsgardianForcesFreki ]]
+
+=== Kreuzer (mittleres Kriegsschiff) ===
+
+* [[ AsgardianForcesNidhöggr ]]
+
+=== Zerstörer (große Kriegsschiffe) === 
+
+* [[ AsgardianForcesFenrir ]]
+
+=== Schlachtschiffe (riesige Kriegsschiffe) ===
+
+* [[ AsgardianForcesSleipnir ]]
+
+=== Bombarde (Kriegsschiff für planetare oder groß Stationen Angriffe) ===
+
+* [[ AsgardianForcesJörmungandr ]] Ein Gigantisches Schlachtschiff welches vor allem für die planetare Belagerung und den planetaren Bombardemends ausgerichtet ist
+
+== KurzstreckenSchiffe (ohne eigenen Hyperraumantrieb) ==
+
+=== Schaluppe (Kleines kurzstrecken Schiff hauptsächlich für personen) ===
+
+=== Kutter (Kleines kurzstrecken Schiff mit verschiedenen Ausrüstungen) ===
+
+* [[ VendarionPurpleKraken_r | Vendarion Purple Kraken 1014-r ]] Der Kraken ist ein Kleiner Kutter der dazu ausgeleg ist im Weltall verschiedene arbeiten zu verrichten. Das mittelteil ist ein Octagon wo sich an jeder Seite eine Gear Rail befindet. Außerdem hat der Kraken 8 Arme an seiner Unterseite. Die arme des Krakens haben am Ende eine kleine Gear Rail für ein einziges gerät und kommen standartmäßig mit einem schneide laser, einem Bergbau Laser, 2 Greifarmen, 2 hydraulik Zangen, eine Luftdüse und eine Wasser Strahler. Der Kraken bietet platz für eine Person.
+
+== Frachter ==
+
+=== Klipper (Schnelle Frachtschiffe) ===
+
+* [[ VendarionFlashingManta_r | Vendarion Flashing-Manta 2304-r ]] Der Manta ist ein Frachter welcher für den schnellen Transport von Waren durch gefährliche Gebiete gemacht ist. Manch einer meint es sei offensichtlich von Vendarion für Schmuggler entwickelt. Vendarion allerdings behauptet das die qullitäten des Manta nicht mit schmugglern im Hinterkopf entwickelt wurden. Sie sagen es gibt viele Menschen, welche in den äußersten bereichen des erkundeten Alls leben für die man teilweise durch sehr gefährliche Gebiete muss. Der Manta hat Platz für 6 Personen bietet allerdings eher wenig kompfort. Die Küche und der aufenthaltsraum sind sehr zweckmäßig und bietet nur einen Essentisch für zusammen 4 Personen. Der Manta ist außer einer Frontkanone und einem Geschütz nicht weiter beaffnet. Auch die sonstige Ausrüstung ist beschränkt, Außer einem Mittelstarken Traktorstrahl und einem Schneidelaser an der Front besitzt der Manta keine ausrüstung. An der Front seite befindet sich allerdigs eine Mittelgroße Gear Rail.
+'''Räume:''' Brücke, 3 2-Personen Räume, kleiner Aufenthaltsraum mit Küchenzeile, großer Lagerraum
+
+=== Galeone (Schwerfällige Frachtschiffe) ===
+
+* [[ VendarionObsidianOrca_r | Vendarion Obsidian-Orca 3101-r ]] Der Orca ist ein zwar sehr schwerfälliger allerdings auch gut geschützter Frachter. Hierbei handelt es sich allerdings weniger um einen Trnasport frachter, sondern eher um ein Sammlerschiff. Es ist sehr plump und blockig designed. Das Schiff bietet Platz für 8 Personen und einen angenehmen aufenthaltsraum. Die befaffnung beschränkt sich zwar blos auf 2 bemannbare Geschütztürme allerdings ist eine der Orca recht stark gepanzert. Außerdem hat der Orca viele Pracktische ausstattungen. Er besitzt 4 andockstellen für andere Schiffe an sowohl der Backbort als auch an der Steuerbord seite je einen Kran und einen Traktorstrhl von mittlerer Stärke (zusammen allerdings auch nutzbar da sie sich an der Unterseite befinden). Außerdem befindet sich an der Frontseite eine Gears Rail, Eine befestigungs Schiene für verschiedene andere utensielien. Standartmäßig ist die Gears Rail mit einem Schnittlaser, einem Bergbaulaser und hydraulik Armen.
+'''Räume''' Brücke, 2 3-Personen Räume, ein 2-Personen Raum, angenehmer Aufenthaltsraum mit Küchenzeile, sehr großer Lagerraum.
+
+== Sonstiges ==
+
+=== Katamaran (Schiffe mit mehreren Rümpfen die alle je autonom agieren können) ===
+
+* [[ VendarionSilverShark_r | Vendarion Silver-Shark 1409-r ]] Eine einpersonen Kapsel mit eigenem Antrieb für kurzstrecken. diese Kapseln können mit anderen Vendarion Kapseln zu einem größeren Katamaran zusammengefügt werden. Um einen Hyperraumantrieb zu nuten müssen mindestens 4 solcher Kapseln an eine externe Hyperraum Gondeln angeschlossen werden.
+'''Räume''' Ein Raum mit allem ähnlich einem Wohnmobil
+
+* [[ VendarionSilverShark_l | Vendarion Silver-Shark 1410-l ]] Wie die r version des Silver-Sharks nur in der luxusvariante. Dies schlägt sich allerdings nur in der innenausstattung nicht in den Maschinen der kasel aus. Mit luxus ist hier allerdings nicht prunk und glorie gemeint. Es ist und bleibt ein Schiff für abenteuerlustige vagabunden die sich nichts aus glitzer und glanz machen.
+'''Räume''' Ein Raum mit allem ähnlich einem Wohnmobil
+
+* [[ VandarionSilverSharkSwarm_e | Vandarion Silver-Shark-Swarm 1409/10-e-03 ]] Ein Hyperraumantrieb für die Silver-Shark Reihe. Vier Silver-Shark Kapseln werden benötigt, um einen solchen antrieb zu betreiben.
+
+* [[ VandarionSilverCarrion_e | Vandarion Silver-Carrion 1409/10-e-02 ]] Eine Energie kapsel um den Vandarion Silver-Shark-Swarm zu versorgen, auch mit weniger als 4 Sharks.
+
+=== Pinke (mitellgroßes langstrecken Schiff) ===
+
+=== Schebecke (mittelgroße sehr wendige bewaffnete schiffe. Typisch für Piraten, Abenteurer etc.) ===
+
+* [[ VendarionBlazingPike_w | Vendarion Blazing-Pike 1803-w ]] Ein wendiges Schiff mit platz für 5 Personen. In dieser Ausführung mit 2 bemannbaren Laser-Geschützten, eine bemannbare Plasma-Geschütz, ein Torpedorohr und einer front Kanone. Um mehr Platz für die Energiekapsel der Kanone zu haben und aufgrund der dickeren Außenpanzerung wurde verzichtet einen angenehmes Wohngefühl zu schaffen. Die wohnräume beschränken sich auf eine kleine Küche mit einem Tisch mit platz für 2 Personen. Da es keinen zentralen Maschinenraum gibt muss für die wartung durch die verwinkelten röhren gekrochen werden.
+'''Räume''' Brücke, 2 2-Personen Kapseln, 1 1-Person Kapsel, Laderaum (klein), Essküche.
+
+* [[ VendarionBlazingPike_a | Vendarion Blazing-Pike 1803-a ]] Ein wendiges Schiff mit Platz für 6 Personen. In dieser Ausführung mit 2 bemannbaren Partikel-Geschützen und einer Frontkanone. Der Lagerraum ist mittel groß und das Schiff verfügt über einige Sonderaustatuungen. Es hat einen Traktorstrahl mit geringer stärke und einen kleinen schneide Laser. Dieses Modell ist an sich wie das modell 1803-w allerdings weniger für den Kampf sonder stärker eher zum wohnen gemacht. Es gibt mehr platz in den Schlafräumen und die 2-Personen Räume lassen sich sogar mit einer zieh wand seperieren. Außerdem gibt es einen Gemeinschaftsraum mit einer langen Tafel für ca. 8 Personen direkt an der Küche.
+'''Räume''' Brücke, 3 2-Personen Räume, Laderaum (mittel), Aufenthaltsraum mit Küchenzeile
+
+=== Yacht (Schnelle Peronen Schiffe) ===
+
+== Ausrüstung ==
+
+=== Waffen ===
+
+* [[ BemannbareGeschütze | Bemannbare Geschütze ]] eine Kapsel an der Aussenhülle in der man ein Geschützturm steuern kann
+
+* [[ FerngesteuerteGeschütze | Ferngesteuerte Geschütze ]] Ein Geschütz, welches sich üder ein Fernverbindung steuern lässt
+
+=== Kommunikation ===
+
+* [[ FernSignalSender | FernSignal Sender ]] Ein Sender für Hyperraum übertragungen. Hiermit können Signale mit virtueller Überlichtgeschwindigkeit durch den Hyperraum geschickt werden
+
+* [[ FernSignalEmpfänger| FernSignal Empfänger ]] Ein Empfänger der die FernSignale aus dem Hyperraum empfangen kann.
+
+=== Gear Rail Equipment ===
+
+* [[ TeleskopGreifarm | Teleskop Greifarm ]] Ein Vernzusteuernder Arm bei welchem man lediglich die Greifhand im 3D Raum steuert und der Arm reagiert über IK dann darauf
+
+* [[ SchneideLaser | SchneideLaser ]] Der Schneidelaser ist ein Hochleistungslaser welcher klare cuts durch verschiedene Materiealien machen kann.
+
+* [[ BergbauLaser | BergbauLaser ]] Der BergbauLaser ist besteht aus 4 sich rotierenden lasern. In deren Mitte befindet sich ein Plasma Strahler welcher in regelmäßigen Pulsen den durch die rotierenden Laser geschwächten Steine Wegsprengt.
+
+* [[ HydraulikZange | Hydraulik Zange ]] Ein an einem Stabielem dafür etwas weniger flexiblem arm Befestigte Hydraulische Zange welche dinge sowohl auf ziehen als auch zusammen drücken kann. Der Arm verfügt über schwache Steuerdüsen um in der Schwerelosigkeit mehr kontrolle zu haben.
+
+* [[ Luftdüse | Luftdüse ]] Eine Düse mit der man Luft oder auch andere Gase verstrahlt umzum beispiel Sand oder andere kleinteile weg zu sprühen.
+
+* [[ WasserStrahler | WasserStrahler ]] Ein Schlauch zum verschießen von Wasser oder Wasser ähnlichen Flüssigkeiten. Dies kann man einmal zum Löschen von Feuern oder aber auch zum wegwaschen von Dingen nutzen.
+
+* [[ PlasmaBrenner | PlasmaBrenner ]] Ein Plasmabrenner der entweder eine sehr kleine extrem heiße flamme zum zerschneiden von dingen oder auch zum schweißen erzeugen kann. Aber auch auch eine große eher einem Flammenwerfer ähnliche Flamme ist möglich.

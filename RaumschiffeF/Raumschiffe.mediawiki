@@ -1,3 +1,33 @@
 = Raumschiffe =
 
 Raumschiffe sind nun ein wichtiger Teil der Menschheit. Die Menschheit verbreitet sich immer weiter im All und ist dabei auch zwischen den Welten weiterhin vernetzt. Durch die verschiedensten Aufgaben die das Leben im All bereit hält sind viele verschiedene arten von gefährten entstanden. Von kleinen sportlichen Flitzern bis zu riesigen Tankern gibt es Raumschiffe in allen möglichen Formen (Eine Liste aller Schiffe: [[ RaumschiffeListe | Hier ]]). Hierbei haben verschiedene Hersteller sich auf verschiedene Arten solcher Raumschiffe spezialisiert (Eine Liste aller Hersteller: [[ HerstellerListe | Hier ]]). Wie bei anderen Technologien auch besteht auch bei Raumschiffen ein riesieger Unterschied zwischen solchen die direkt von den Greylings kommen, solchen welche Greyling Technologie nutzen und solchen die rein von Menschenhand gebaut sind. 
+
+== Ausrüstung ==
+
+=== Waffen ===
+
+* ''Bemannbare Geschütze:'' eine Kapsel an der Aussenhülle in der man ein Geschützturm steuern kann
+
+* ''Ferngesteuerte Geschütze:'' Ein Geschütz, welches sich üder ein Fernverbindung steuern lässt
+
+=== Kommunikation ===
+
+* ''FernSignal Sender:'' Ein Sender für Hyperraum übertragungen. Hiermit können Signale mit virtueller Überlichtgeschwindigkeit durch den Hyperraum geschickt werden
+
+* ''FernSignal Empfänger:'' Ein Empfänger der die FernSignale aus dem Hyperraum empfangen kann.
+
+=== Gear Rail Equipment ===
+
+* ''Teleskop Greifarm:'' Ein Vernzusteuernder Arm bei welchem man lediglich die Greifhand im 3D Raum steuert und der Arm reagiert über IK dann darauf
+
+* ''SchneideLaser:'' Der Schneidelaser ist ein Hochleistungslaser welcher klare cuts durch verschiedene Materiealien machen kann.
+
+* ''BergbauLaser:'' Der BergbauLaser ist besteht aus 4 sich rotierenden lasern. In deren Mitte befindet sich ein Plasma Strahler welcher in regelmäßigen Pulsen den durch die rotierenden Laser geschwächten Steine Wegsprengt.
+
+* ''Hydraulik Zange:'' Ein an einem Stabielem dafür etwas weniger flexiblem arm Befestigte Hydraulische Zange welche dinge sowohl auf ziehen als auch zusammen drücken kann. Der Arm verfügt über schwache Steuerdüsen um in der Schwerelosigkeit mehr kontrolle zu haben.
+
+* ''Luftdüse:'' Eine Düse mit der man Luft oder auch andere Gase verstrahlt umzum beispiel Sand oder andere kleinteile weg zu sprühen.
+
+* ''WasserStrahler:'' Ein Schlauch zum verschießen von Wasser oder Wasser ähnlichen Flüssigkeiten. Dies kann man einmal zum Löschen von Feuern oder aber auch zum wegwaschen von Dingen nutzen.
+
+* ''PlasmaBrenner:'' Ein Plasmabrenner der entweder eine sehr kleine extrem heiße flamme zum zerschneiden von dingen oder auch zum schweißen erzeugen kann. Aber auch auch eine große eher einem Flammenwerfer ähnliche Flamme ist möglich.
