@@ -2,4 +2,4 @@ Welcome to the Galaxya wiki!
 
 Galaxya ist ein Pen and Paper Setting im Weltall. Die Menschheit wurde von einer mysteriösen Alien Spezies besucht was das Leben auf der Erde völlig auf den Kopf gestellt hat.
 
-[[ RaumschiffeF\Raumschiffe | Raumschiffe ]]
+[[ \\RaumschiffeF\Raumschiffe | Raumschiffe ]]
