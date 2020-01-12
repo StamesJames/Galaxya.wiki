@@ -1,0 +1,1 @@
+Ein Vernzusteuernder Arm bei welchem man lediglich die Greifhand im 3D Raum steuert und der Arm reagiert über IK dann darauf

@@ -1,0 +1,1 @@
+Ein Empfänger der die FernSignale aus dem Hyperraum empfangen kann.
