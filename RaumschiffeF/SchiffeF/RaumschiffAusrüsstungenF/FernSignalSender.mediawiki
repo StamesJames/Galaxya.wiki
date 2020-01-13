@@ -1,1 +1,3 @@
+= Fernsignal Sender =
+
 Ein Sender für Hyperraum übertragungen. Hiermit können Signale mit virtueller Überlichtgeschwindigkeit durch den Hyperraum geschickt werden

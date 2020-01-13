@@ -1,1 +1,3 @@
-eine Kapsel an der Aussenhülle in der man ein Geschützturm steuern kann
+= Bemannbare Geschütze =
+
+Eine Kapsel an der Aussenhülle in der man ein Geschützturm steuern kann

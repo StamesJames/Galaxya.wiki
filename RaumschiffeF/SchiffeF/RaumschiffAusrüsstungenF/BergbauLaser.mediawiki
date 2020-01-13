@@ -1,1 +1,3 @@
+= BergbauLaser =
+
 Der BergbauLaser ist besteht aus 4 sich rotierenden lasern. In deren Mitte befindet sich ein Plasma Strahler welcher in regelmäßigen Pulsen den durch die rotierenden Laser geschwächten Steine Wegsprengt.

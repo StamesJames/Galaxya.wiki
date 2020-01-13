@@ -1,2 +1,6 @@
+= Vendarion Blazing Pike =
+
 Ein wendiges Schiff mit platz für 5 Personen. In dieser Ausführung mit 2 bemannbaren Laser-Geschützten, eine bemannbare Plasma-Geschütz, ein Torpedorohr und einer front Kanone. Um mehr Platz für die Energiekapsel der Kanone zu haben und aufgrund der dickeren Außenpanzerung wurde verzichtet einen angenehmes Wohngefühl zu schaffen. Die wohnräume beschränken sich auf eine kleine Küche mit einem Tisch mit platz für 2 Personen. Da es keinen zentralen Maschinenraum gibt muss für die wartung durch die verwinkelten röhren gekrochen werden.
-'''Räume''' Brücke, 2 2-Personen Kapseln, 1 1-Person Kapsel, Laderaum (klein), Essküche.
+
+== Räume == 
+Brücke, 2 2-Personen Kapseln, 1 1-Person Kapsel, Laderaum (klein), Essküche.
