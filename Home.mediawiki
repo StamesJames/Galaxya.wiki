@@ -11,3 +11,12 @@ Willkommen zu diesem Wiki. Es behandelt all die Neuigkeiten die seit dem erschei
 == fremde Lebewesen ==
 
 Durch die verbreitung der Menschheit im All haben sie viele neue Lebewesen gefunden.
+
+== Regeln == 
+
+Hier finden sie die Links zu den verschiedenen Seiten die die Regeln des Spieles erklären
+
+- [[ Charaktererstellung | Charaktererstellung ]]
+- [[ Fähigkeitenproben | Fähigkeitenproben ]]
+- [[ Kampf | Kampf ]]
+- [[ Raumkampf | Raumkampf ]]
