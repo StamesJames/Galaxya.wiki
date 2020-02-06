@@ -12,6 +12,6 @@ Um einen großteil der Ausrüstung muss sich keine Gedankten gemacht werden. Das
 Welche nicht standart Ausrüstung ein Charakter erhält hängt von ihren gelevelten Werten ab. Hierbei quallifiziert ein Wert von ab 6 für Gegenstände wobei die Qualität besser wird je höher der Wert ist. Eine grobe beschreibung der Gegenstände ist in der Tabelle unten zu finden. Auch hier sei nochmal gesagt, dass es natürlich möglich ist dies auf die Bedürfnisse der Runde anzupassen. 
 
 {|
-! Fähigkeit !! 6 !! 8 !! 10 !! 12 |-
+! Fähigkeit !! 6 !! 8 !! 10 !! 12 !! |-
 | Pistole || Pistole 0 || Pistole 1 || Pistole 2 || Pistole 3
 |}
