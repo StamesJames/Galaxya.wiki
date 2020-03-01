@@ -1,0 +1,9 @@
+= Arthropodoide =
+
+Die Arthropoden bezeichnete in der früheren Taxonomie die Gleiderfüßer, eine Klasse der Wirbelosen Tiere. Diese beinhalteten die Insekten, Tausendfüßer, Krebstiere, Soinnentiere und die Trilobiten. Diese weitere Einteilung wurde auch in der Habitustaxonomie weiter genutzt. 
+
+* [[ Insektoide | Insektoide]]
+* [[ Myriapodoide | Myriapodoide ]]
+* [[ Crustaceaide | Crustaceaide ]]
+* [[ Arachnoide | Arachnoide ]]
+* [[ Trilobitoide | Trilobitoide ]]

@@ -1,0 +1,9 @@
+= Insektoide =
+
+Die Insektoide werden in verschiedene Familien eingeteilt. Diese unterteilung folgt einer Einteilung wie sie oft von Leien getan wird. Sie besteht aus. 
+
+* Käfer: [[ Coleopteroide | Coleopteroide]]
+* Libellen: [[ Odonatoide | Odonatoide ]]
+* Schmetterlinge: [[ Lepidopteroide | Lepidopteroide ]]
+* Fliegen: [[ Brachycearoide | Brachycearoide ]]
+* Ameisen: [[ Formicideoide | Formicideoide ]]
