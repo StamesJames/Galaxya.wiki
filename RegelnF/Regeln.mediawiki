@@ -1,0 +1,8 @@
+= Regeln =
+
+Hier sind Links zu verschiedenen Seiten zu Regeln
+
+- [[ Charaktererstellung | Charaktererstellung ]]
+- [[ FertigkeitenProben | FertigkeitenProben ]]
+- [[ Kampf | Kampf ]]
+- [[ Raumkampf | Raumkampf ]]
