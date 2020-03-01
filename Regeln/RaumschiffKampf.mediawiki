@@ -1,0 +1,40 @@
+= Raumschiff Kampf =
+
+Bricht ein Raumschiff Kampf aus, so wählen die Spieler alle gleichzeitig geheim eine Aktion aus. Anchließend werden die Aktionen ausgespielt und die Spieler haben pro Spieler eine Sekunde Zeit sich zu besprechen und ihre Aktionen zu Wählen, hierbei müssen die Aktionen 2 Sekunden nach abschluss der Besprechungszeit niedergelegt sein ansonsten tut der Spieler nichts. 
+
+== Aktionen ==
+
+Aktionen können je nachdem ausgeführt werden, an welcher Station der Spieler sich gerade befindet. Es ist zu beachten, dass nicht jedes Raumschiff über alle Stationen verfügt.
+
+=== Stationsunabhängige ===
+
+* Station Ändern (Der Spieler läuft von seiner Station zu einer anderen)
+* Befehle Geben (Der Spieler hat 5 Sekunden Zeit den anderen Spielern etwas zu sagen)
+* Sich Sammeln (Der Spieler Sammelt sich, dies löst ihn von eventuellen schwierigkeiten)
+
+=== Piloten Station ===
+
+* Volle Ausweichrolle (Alle Angriffe in der Runde sind um 4 erschwert aber Gegnerrische Angriffe auch)
+* Neutrale Position (Keine Boni oder Mali auf Aktionen durch die Raumschiff Position)
+* Volle Breitseite (Alle Angriffe diese Runde haben einen Bonus von 4 aber gegenerische Angriffe auch)
+* Angriff auf X (Das Schiff positioniert sich so, dass ein gezielter Angriff auf bestimmte Stationen nicht mehr erschwert ist)
+
+=== Sensoren Station ===
+
+* Schiffsanalyse (Der Spieler bekommt Informationen über den Zustand über das eigene Schiff)
+* Gegneranalyse (Der Spieler bekommt Informationen über den Zustand des gegnerischen Schiffes)
+* Antizipieren (Der Spieler bekommt Informationen über die Aktion die das gegnerische Schiff gerade macht (können auch Finten sein) )
+
+=== Maschinen Raum ===
+
+=== Waffen Station ===
+
+* Waffen Abfeuern ()
+* Gezielter Angriff ()
+
+=== Bemannbare Geschütze ===
+
+* Waffen Abfeuern ()
+* Gezielter Angriff ()
+
+=== Schiffskontrolle ===
