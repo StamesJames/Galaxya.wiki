@@ -1,0 +1,26 @@
+= Kampf =
+
+== Initiative ==
+
+Bricht ein Kampf aus so werfen alle Beteiligten eine Fertigkeitsprobe auf die Waffe mit welcher sie in den Kampf starten wollen. Die Reihenfolge in der die Beteiligten dran sind ist hierbei bestimmt druch die höhe der Würfe. Eipcpoints die bei diesen Würfen erzielt werden, entsprechen Aktionen die getan werden können bevor Beteiligte ohne Eipcpoints etwas tuen können. Failpoints Bewirkein eine erschwerniss in der ersten Kampfhandlung die von dem Beteiligten ausgeführt wird. Haben also beispielsweise 
+
+Marie: Ergebniss 16 Epicpoints: 3
+John: Ergebniss 10 Eipcpoints: 1
+Karl: Ergebniss 5 Epicpoints: 0
+Klara: Ergbniss fail Failpoints: 3
+
+so würde zunächst Marie eine aktion ausfürhen und dann John. Da nun Marie mit 2 weiteren Epicpoints die einzige ist, welche noch welche übrig hat darf sie 2 weitere Aktionen ausführen. Anschließend wird in der Reihenfolge Marie, John, Karl, Klara vortgefahren, wobei Klara in ihrer ersten Handlung eine Erschwerniss von 3 hat.
+
+== Angriffe ==
+
+=== Nahkampf ===
+
+Wird ein Nahkampfangriff ausgeführt, so würfelt der Angreifer eine Probe auf die Entsprechende Waffenfertigkeit. Möchte dass Ziel Ausweichen oder Blocken so muss es eine Fertigkeitsporbe auf die entsprechende Fertigkeit ausführen, welche allerdings um die Punkte des Angriffes welche über 4 hinaus gehen erschwert ist. 
+
+=== Fernkampf ===
+
+Wird ein Fehrnkampfangriff ausgeführt, so würfelt der Angreiffer eine robe auf die entsprechende Waffenfertigkeit, erschwert um die Hälfte des eigenen Deckungswert und um den Vollen Deckungswert des Ziels. Hat der Angreiffer die Fertigkeit aus der Deckung Schießen, so kann der Eigene Deckungswert um je einen Punkt pro geskilltem Punkt ignoriert werden (nach der halbierung). 
+
+=== In Deckung Gehen ===
+
+Möchte ein Beteiligter in Deckung gehen, so wird eiene Probe auf das entsprechende Talent abgelegt. ist es erfolgreich, so ergibt sich ein Deckungswert von Epicpoints + 1. Ist die Probe nicht erfolgreich, so wurde schlicht keine Deckung gefunden. Sollten Failpoints erreicht worden sein, so hat der Betroffende sich aus versehen extra exponiert positioniert und Fernkampfangriffe auf sind um die Failpoints erleichtert. 

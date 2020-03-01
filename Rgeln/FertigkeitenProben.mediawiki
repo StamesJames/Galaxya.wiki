@@ -1,0 +1,25 @@
+= Fertigkeiten Proben =
+
+Soll eine Probe auf eine Fertigkeit ausgeführt werden, so muss der Spieler den passenden Würfel zu seinem Fertigkeitswert werfen. Der passende Würfel ist auf dem Charakterbogen zu finden. Die Probe ist geschafftm wenn der Spieler eine 4 oder höher erreicht. Der Spielleiter kann eine Probe schwerer oder einfacher machen, was bedeuted, dass entweder mehr oder weniger als 4 erreicht werden muss. Wird ein Wurf um 2 schwerer gemacht, muss also eine 6 oder höher erreicht werden, wird eine Probe um 2 erleichtert muss also nur ein 2 oder höher erreicht werden. 
+
+== Fehlschläge ==
+
+Wird bei einer Probe eine 1 gewürfelt, ist die Probe auf jeden Fall fehlgeschlagen. Der Spieler muss die Probe erneut machen, sollte sie ihm erneut nicht gelingen, so zählt sie als kritisch fehlgeschlagen. Wird auch bei dieser Probe wieder eine 1 gewürfelt, so muss erneut gewürfelt werden und es wird immer schlimmer wie sehr die Probe fehlgeschlagen ist. 
+
+== Episches ==
+
+Wird bei einer Probe das höchste Ergebniss des Würfels geworfen, so Würfelt der Spieler erneut und die Ergebnisse werden addiert. Dies kann immer wieder passieren, bis einmal nicht das höchste Ergebniss geworfen wird. Für je 4 Punkte die das addierte Ergebniss über dem ursprünglich zu erreichenden liegt, erhält der Spieler einen Epicpoint. Epicpoints können von den Spielern genutzt werden um besonders epische Ergebnisse zu erzeugen. Hier einige Beispiele
+
+Angriff Epicpoints 1: Der Angriff lässt das Ziel in einer unvorteilhaften Position zurück.
+Angriff Epicpoints 5: Der Angreiffer springt über das Ziel enthauptet dabei das Ziel und landet elegant hinter ihm
+
+Technik Epicpoints 1: Beim Reparieren konnte das Gerät vereinfacht werden und dadurch wurden einige Materialien gewonnen 
+Technik Epicpoints 5: Beim Reparieren konnte das Gerät verbesert werden und es hat nun zusätzliche Funktionen bzw. ist in dem besser was es tut
+
+== Epic vs Fehlschlag ==
+
+Ist eine Probe einmal in einer Epischen Folge so enden 1 diese aber erzuegen keine Fehlschlag folgen, genauso endet ein Epischer Wurf lediglich eine Fehlschlagfolge erzeugt aber keine epische Folge.
+
+== Spielleite Hinweise ==
+
+Fertigkeitsproben sollten nur dann eingesetzt werden, wenn diese interessante Ergebnisse erzeugen können. Eine gute Regel ist es sich zu überlegen ob man sowohl im Fehlschlag als auch im Erfolg eine Interessantes Ergebnis zu erzählen hat. 
