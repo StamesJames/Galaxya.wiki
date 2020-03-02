@@ -1,4 +1,24 @@
-= Ausrüstung
+= StandartAusrüstung
+
+{|
+! Fähigkeit !! 6 !! 8 !! 10 !! 12 !! |-
+| Pistole || Pistole 0 || Pistole 1 || Pistole 2 || Pistole 3 || |-
+| Gewehre || Gewehr 0 || Gewehr 1 || Gewehr 2 || Gewehr 3 || |-
+| Scharfschütze || Scharfschützengewehr 0 || Scharfschützengewehr 1 || Scharfschützengewehr 2 || Scharfschützengewehr 3 || |-
+| Bögen || Bogen 0 || Bogen 1 || Bogen 2 || Bogen 3 || |-
+| Armbrüste || Armbrust 0 || Armbrust 1 || Armbrust 2 || Armbrust 3 || |-
+| Einhänder || Einhänder 0 || Einhänder 1 || Einhänder 2 || Einhänder 3 || |-
+| Zweihänder || Zweihänder 0 || Zweihänder 1 || Zweihänder 2 || Zweihänder 3 || |-
+| Stangen || Stangen 0 || Stangen 1 || Stangen 2 || Stangen 3 || |-
+| Waffenlos || Schlagring 0 || Schlagring 1 || Schlagring 2 || Schlagring 3 || |-
+| Fliretn || Schickes Outfit || Gehobenes Outfit || Verführerische Abendgarderobe || gut gefüllter Kleiderschrank || |-
+| Einschüchtern || / || / || Folter Werkzeug || Folter Kammer || |-
+| Robotik || kleiner Roboter || einfaches Werkzeug || Großer Roboter || Roboter Labor || |-
+| Computer || einfacher Laptor || High-Ende Labtop || High End Rechen System || Super Computer Cluster || |-
+| Schlösser || Einfaches Einbruch Werkzeug || Dietrich Set || Schloss Scanner || Dietrich Roboter || |-
+| Gärtnerei || Gartenutensilien || Hochbete || Gewächshaus || Garten Station || |-
+
+|}
 
 == Quallitätsstufen ==
 
