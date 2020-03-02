@@ -4,13 +4,9 @@
 
 Willkommen zu diesem Wiki. Es behandelt all die Neuigkeiten die seit dem erscheinen der Greylings im Jahre 2047 passiert sind und entdeckt wurden.
 
-== Raumschiffe ==
-
-[[ Raumschiffe | Raumschiffe ]] sind nun ein wichtiger Teil dem Menscheit. Durch die verbreitung der Menschen im All sind [[ Raumschiffe | Raumschiffe ]] sehr wichtig geworden. Mehr zu Raumschiffen [[ Raumschiffe | Hier ]]
-
-== fremde Lebewesen ==
-
-Durch die verbreitung der Menschheit im All haben sie viele neue [[ LebenInDerGalaxy | Lebewesen ]] gefunden.
+== Hier Mehr zu ==
+* [[ Raumschiffe | Raumschiffe ]]
+* [[ LebenInDerGalaxy | Lebewesen ]]
 
 == Regeln == 
 

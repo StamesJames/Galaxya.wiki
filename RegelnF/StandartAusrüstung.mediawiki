@@ -1,0 +1,165 @@
+= Ausrüstung
+
+== Quallitätsstufen ==
+
+Jeder gegenstand hat eine Qualitätsstufe was angibt wie gut dieser Gegenstand ist. Bei Waffen bestimmt dies zum Beispiel die Werte.
+
+== Waffen ==
+
+=== Nahkampf ===
+
+Faust:
+    Schaden t: Stärke
+
+1H Knüppel:
+    Schaden-1: W4 + Stärke (bei >4 kaputt)
+    Schaden 0: W4 + Stärke
+    Schadne 1: W4 + Stärke + 2
+    Schaden 2: W6 + Stärke + 2
+    Schaden 3: W8 + Stärke + 2
+
+2H Knüppel:
+    Schaden-1: W4 + 2*Stärke (bei >4 kaputt)
+    Schaden 0: W4 + 2*Stärke
+    Schadne 1: W4 + 2*Stärke + 2
+    Schaden 2: W6 + 2*Stärke + 2
+    Schaden 3: W8 + 2*Stärke + 2
+
+1H Klingenwaffe:
+    Schaden-1: W4 + Stärke (bei >4 kaputt)
+    Schaden 0: W4 + Stärke
+    Schadne 1: W4 + Stärke + 2
+    Schaden 2: W6 + Stärke + 2
+    Schaden 3: W8 + Stärke + 2
+
+2H Klingenwaffe:
+    Schaden-1: W4 + 2*Stärke (bei >4 kaputt)
+    Schaden 0: W4 + 2*Stärke
+    Schadne 1: W4 + 2*Stärke + 2
+    Schaden 2: W6 + 2*Stärke + 2
+    Schaden 3: W8 + 2*Stärke + 2
+
+1H Speer:
+    Schaden-1: W4 + Geschick (bei >4 kaputt)
+    Schaden 0: W4 + Geschick
+    Schadne 1: W4 + Geschick + 2
+    Schaden 2: W6 + Geschick + 2
+    Schaden 3: W8 + Geschick + 2
+2H Speer:
+    Schaden-1: W4 + 2*Geschick (bei >4 kaputt)
+    Schaden 0: W4 + 2*Geschick
+    Schadne 1: W4 + 2*Geschick + 2
+    Schaden 2: W6 + 2*Geschick + 2
+    Schaden 3: W8 + 2*Geschick + 2
+
+=== Fernkampf ===
+
+Pistole:
+    Schaden-1: W4 (bei >4 kaputt)
+    Schaden 0: W4
+    Schaden 1: W6
+    Schaden 2: W8
+    Schaden 3: W8 + 2
+    Entfernung: 3-15, 3/+1
+    Magazin: 10
+    Nachladen: 1
+
+Maschienen Pistole
+    Schaden-1: 2 * W4 (bei >4 kaputt)
+    Schaden 0: 2 * W4
+    Schaden 1: 2 * W6
+    Schaden 2: 2 * W8
+    Schaden 3: 2 * W8 + 2
+    Entfernung: 3-10, 2/+1
+    Magazin: 5 (Salven)
+    Nachladen: 1
+
+Gewehr:
+    Schaden-1: W4 (bei >4 kaputt) + 2
+    Schaden 0: W4 + 2
+    Schaden 1: W6 + 2
+    Schaden 2: W8 + 2
+    Schaden 3: W8 + 4
+    Entfernung: 3-15, 5/+1
+    Magazin: 12
+    Nachladen: 2
+
+Strumgewehr:
+    Schaden-1: 2 * W4 (bei >4 kaputt) + 2
+    Schaden 0: 2 * W4 + 2
+    Schaden 1: 2 * W6 + 2
+    Schaden 2: 2 * W8 + 2
+    Schaden 3: 2 * W8 + 4
+    Entfernung: 3-10, 3/+1
+    Magazin: 5 (Salven)
+    Nachladen: 2
+
+Scharfschützengewehr:
+    Schaden-1: 2 * W6 (bei >4 kaputt) + 2
+    Schaden 0: 2 * W6 + 2
+    Schaden 1: 2 * W8 + 4
+    Schaden 2: 2 * W10 + 4
+    Schaden 3: 2 * W12 + 6
+    Entfernung: 10-100, 15/+1
+    Spezial: Liegend
+    Magazin: 4
+    Nachladen: 4
+
+Bogen:
+    Schaden-1: W4 (bei >4 kaputt) + 2
+    Schaden 0: W4 + 2
+    Schaden 1: W6 + 2
+    Schaden 2: W8 + 3
+    Schaden 3: W10 + 4
+    Entfernung: 3-15, 3/+1
+    Magazin: 1
+    Nachladen: 1
+
+Armbrust:
+    Schaden-1: W4 (bei >4 kaputt) + 2
+    Schaden 0: W4 + 2
+    Schaden 1: W6 + 2
+    Schaden 2: W8 + 3
+    Schaden 3: W10 + 4
+    Entfernung: 3-15, 5/+1
+    Magazin: 1
+    Nachladen: 2
+
+=== Schilde === 
+
+Buckel:
+    Blocken: 1
+    Deckung: 0
+    NahkampfMalus: 0
+    Fernkampfmalus: 1
+    Spezielles: Benötigt keine extra Hand
+
+Kleines Schild:
+    Blocken: 2
+    Deckung: 2
+    Nahkampfmalus: 2
+    Fernkampfmalus:2
+
+Schützenschild:
+    Blocken: 1
+    Deckung: 1
+    Nahkampfmalus: 3
+    Fernkampfmalus: 0
+
+Mittelschild:
+    Blocken: 3
+    Deckung: 3
+    Nahkampfmalus: 4
+    Ferkampfmalus: 4
+
+Großschild:
+    Blocken: 3
+    Deckung: 4
+    Nahkampfmalus: 5
+    Fernkampfmalus: 5
+
+Turmschild:
+    Blocken: 3
+    Deckung: 5
+    Nahkampfmalus: 6
+    Fernkampfmalus: 5

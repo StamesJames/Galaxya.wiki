@@ -24,3 +24,15 @@ Wird ein Fehrnkampfangriff ausgeführt, so würfelt der Angreiffer eine robe auf
 === In Deckung Gehen ===
 
 Möchte ein Beteiligter in Deckung gehen, so wird eiene Probe auf das entsprechende Talent abgelegt. ist es erfolgreich, so ergibt sich ein Deckungswert von Epicpoints + 1. Ist die Probe nicht erfolgreich, so wurde schlicht keine Deckung gefunden. Sollten Failpoints erreicht worden sein, so hat der Betroffende sich aus versehen extra exponiert positioniert und Fernkampfangriffe auf sind um die Failpoints erleichtert. 
+
+=== Spezielle Aktionen ===
+
+==== Nahkampf ====
+
+- Niederwerfen (6) (Danach vergleichende Stärke Probe)
+- Entwaffnen (6) (Danach vergleichende Geschiklichkeits Probe)
+
+==== Fehrnkampf ====
+
+- Gezielter Schuss (sehr groß(1), groß (2), mittel (4), klein (6), sehr klein(8), winzig (10))
+- Kolbenschlag (Nahkampf angriff mit einer Fehrnkampfwaffe)
