@@ -1,6 +1,6 @@
 = StandartAusrüstung
 
-Jede Fertigkeit, welche bei der Charaktererstellung geskillt wird, gibt eventuell besondere Anfangsausrüstung. Diese lassen sich hier in der Tabelle ablesen. Zu den Waffen finden sich Werte weiter unten. 
+Jede Fertigkeit, welche bei der Charaktererstellung geskillt wird, gibt eventuell besondere Anfangsausrüstung. Diese lassen sich hier in der Tabelle ablesen. Zu den Waffen finden sich Werte weiter unten. Wird in der Tabelle von z.B. Einhänder x gesprochen ist damit ein beliebiger Einhänder der Quallitätsstufen x gemeint also bei Einhänder 1 zum Beispiel ein 1H Knüppe Stufe 1.
 
 {|
 ! Fertigkeit !! 6 !! 8 !! 10 !! 12 !! |-
