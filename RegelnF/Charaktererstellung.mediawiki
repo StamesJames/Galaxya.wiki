@@ -4,7 +4,8 @@ Bei der Charaktererstellung sollte immer bedacht werden, das dies nur die grobe 
 
 == Charakterwerte ==
 
-Beim erstellen eines Charakters stehen den Spielern 15 Punkte zur verfügung. Mit diesen Punkten können die Werte welche auf dem Charakterbogen zu finden sind gesteigert werden. Je ein Punkt kann genutzt werden um einen beliebigen Wert um einen Würfel zu verbessern. Wie Diese Werte genutzt werde kann auf der Seite [[ Fähigkeitenproben | Fähigkeitenproben ]] nachgesehen werden. 
+Beim erstellen eines Charakters stehen den Spielern 15 Punkte zur verfügung. Mit diesen Punkten können die Werte welche auf dem Charakterbogen zu finden sind gesteigert werden. Je ein Punkt kann genutzt werden um einen beliebigen Wert um einen Würfel zu verbessern. Wie Diese Werte genutzt werde kann auf der Seite [[ FertigkeitenProben | FertigkeitenProben ]] nachgesehen werden. 
+Soll der Charakter mit Psykräften erschaffen werden, so müssen hierfür 3 Punkte ausgegeben werden, allerdings stehen dann die auf dem PsyCharakterbogen aufgelisteten Psykräfte als Fertigkeiten zur verfügung. 
 
 == Ausrüstung ==
 
