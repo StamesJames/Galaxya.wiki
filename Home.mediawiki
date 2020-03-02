@@ -2,13 +2,14 @@
 
 == Wilkommen ==
 
-Willkommen zu diesem Wiki. Es behandelt all die Neuigkeiten die seit dem erscheinen der Greylings im Jahre 2047 passiert sind und entdeckt wurden.
+Willkommen zu diesem Wiki. Es behandelt all die Neuigkeiten die seit dem erscheinen der [[ Greylings | Greylings ]] im Jahre 2047 passiert sind und entdeckt wurden.
 
 == Hier Mehr zu ==
 * [[ Raumschiffe | Raumschiffe ]]
 * [[ Zivilisationen | Zivilisationen ]]
 * [[ Gruppierungen | Gruppierungen ]]
 * [[ LebenInDerGalaxy | Lebewesen ]]
+* [[ Orte | Orte]]
 
 == Regeln == 
 

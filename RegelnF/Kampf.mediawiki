@@ -17,6 +17,9 @@ so würde zunächst Marie eine aktion ausfürhen und dann John. Da nun Marie mit
 
 Wird ein Nahkampfangriff ausgeführt, so würfelt der Angreifer eine Probe auf die Entsprechende Waffenfertigkeit. Möchte dass Ziel Ausweichen oder Blocken so muss es eine Fertigkeitsporbe auf die entsprechende Fertigkeit ausführen, welche allerdings um die Punkte des Angriffes welche über 4 hinaus gehen erschwert ist. 
 
+==== Beidhändiger Kampf ====
+Kämpfer können mit 2 Waffen gleichzeitig bzw. mit einer Waffe mit zwei Schneiden kämpfen. Tuen sie dies, so können sie 2 Angriffe durchfürhen für jeden davon wird wird der Fertigkeitswert allerdings um 2 verringert. 
+
 === Fernkampf ===
 
 Wird ein Fehrnkampfangriff ausgeführt, so würfelt der Angreiffer eine robe auf die entsprechende Waffenfertigkeit, erschwert um die Hälfte des eigenen Deckungswert und um den Vollen Deckungswert des Ziels. Hat der Angreiffer die Fertigkeit aus der Deckung Schießen, so kann der Eigene Deckungswert um je einen Punkt pro geskilltem Punkt ignoriert werden (nach der halbierung). 

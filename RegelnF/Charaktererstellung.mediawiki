@@ -21,9 +21,9 @@ Die Charaktere können noch mit Vor- und Nachteilen weiter individualisiert werd
 - Besonderer Besitz
 - Mental hart (keine mali in stress situation)
 - Harte Knochen
-- Körperlich Hart (natürliche Rüstrung)
+- Körperlich Hart (natürliche Rüstrung + 2)
 - Gute Gesundheit (Lebenspunkte + 5)
-- Beidhändigkeit (Angriffsmalus bei Beidhändigkeit wird halbiert)
+- Beidhändigkeit (Angriffsmalus bei Beidhändigem kampf nur 1 statt 2)
 - Kampfkünstler (suche dir eine Waffenkattung aus, in welcher du statt Stärke Geschicklichkeit nutzen kannst)
 - Gespühr für Greyling Technologie (bei Greyling technologie hast du immer eine 25% chance zu erfahren wie sie funktioniert)
 
