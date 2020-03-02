@@ -10,7 +10,7 @@ Soll der Charakter mit Psykräften erschaffen werden, so müssen hierfür 3 Punk
 == Ausrüstung ==
 
 Um einen großteil der Ausrüstung muss sich keine Gedankten gemacht werden. Das Regelsystem geht davon aus, dass alle Charaktere über gewöhnliche Kleidung und weitere in gewöhnlichen Haushalten zu findende Ausrüstung besitzen. Dies beinhaltet zum Beispiel auch einfache Kochutensielien, Rucksäcke und sogar einfache Zelte und Schlafsäcke. Durch die Charaktererstellung kann es allerdings dazu kommen, dass besonderere Ausrüstungsgegenstände wie Waffen, Wissenschaftliche Utensilien etc. erhalten werden. Außderdem können Dinge in einer besseren Quallität erhalten werden wie zum Beispiel Professionelle Küchen, voll ausgestattete Werkstätten, professionelle Zelte etc. 
-Welche nicht standart Ausrüstung ein Charakter erhält hängt von ihren gelevelten Werten ab. Hierbei quallifiziert ein Wert von ab 6 für Gegenstände wobei die Qualität besser wird je höher der Wert ist. Eine grobe beschreibung der Gegenstände ist in der Tabelle bei [[StandardAusrüstung]] zu finden. Auch hier sei nochmal gesagt, dass es natürlich möglich ist dies auf die Bedürfnisse der Runde anzupassen. 
+Welche nicht standart Ausrüstung ein Charakter erhält hängt von ihren gelevelten Werten ab. Hierbei quallifiziert ein Wert von ab 6 für Gegenstände wobei die Qualität besser wird je höher der Wert ist. Eine grobe beschreibung der Gegenstände ist in der Tabelle bei [[StandartAusrüstung]] zu finden. Auch hier sei nochmal gesagt, dass es natürlich möglich ist dies auf die Bedürfnisse der Runde anzupassen. 
 
 == Vor- und Nachteile ==
 
