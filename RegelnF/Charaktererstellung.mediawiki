@@ -18,25 +18,26 @@ Die Charaktere können noch mit Vor- und Nachteilen weiter individualisiert werd
 
 === Vorteile ===
 
-- Besonderer Besitz
-- Mental hart (keine mali in stress situation)
-- Harte Knochen
-- Körperlich Hart (natürliche Rüstrung + 2)
-- Gute Gesundheit (Lebenspunkte + 5)
-- Beidhändigkeit (Angriffsmalus bei Beidhändigem kampf nur 1 statt 2)
-- Kampfkünstler (suche dir eine Waffenkattung aus, in welcher du statt Stärke Geschicklichkeit nutzen kannst)
-- Gespühr für Greyling Technologie (bei Greyling technologie hast du immer eine 25% chance zu erfahren wie sie funktioniert)
+* Besonderer Besitz
+* Mental hart (keine mali in stress situation)
+* Harte Knochen
+* Körperlich Hart (natürliche Rüstrung + 2)
+* Gute Gesundheit (Lebenspunkte + 5)
+* Beidhändigkeit (Angriffsmalus bei Beidhändigem kampf nur 1 statt 2)
+* Kampfkünstler (suche dir eine Waffenkattung aus, in welcher du statt Stärke Geschicklichkeit nutzen kannst)
+* Gespühr für Greyling Technologie (bei Greyling technologie hast du immer eine 25% chance zu erfahren wie sie funktioniert)
+* Selbstkontrolle (beim Psykraft einsatz kann wenn gewünscht eine Würfelkette abgebrochen werden)
 
 === Nachteile ===
 
-- Lustmolch (Sexualität muss bestimmt werden)
-- Gierig (Geld, Wissen, Dinge)
-- Körperlich beeinträchtigt (eine Gliedmaße wählen)
-- Verlorener Sinn (Sehen, Riechen, Hören, Schmecken)
-- Vergesslich
-- Angsthase (bei schusswechseln hast du eine 25% chance das du dich zusammenkauerst und in Angst verfällst)
-- Einbildungen
-- Verantwortlichkeiten (du hast irgendeine Verantwortlichkeit: Kind, Krankes Familienmitglied)
-- Schulden
-- Unsicherheiten
-- Objekt gebunden
+* Lustmolch (Sexualität muss bestimmt werden)
+* Gierig (Geld, Wissen, Dinge)
+* Körperlich beeinträchtigt (eine Gliedmaße wählen)
+* Verlorener Sinn (Sehen, Riechen, Hören, Schmecken)
+* Vergesslich
+* Angsthase (bei schusswechseln hast du eine 25% chance das du dich zusammenkauerst und in Angst verfällst)
+* Einbildungen
+* Verantwortlichkeiten (du hast irgendeine Verantwortlichkeit: Kind, Krankes Familienmitglied)
+* Schulden
+* Unsicherheiten
+* Objekt gebunden

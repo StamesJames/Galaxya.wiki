@@ -1,0 +1,7 @@
+= Psykräfte Regeln =
+
+Psykräfte prägen sich je nach Person unterschiedlich aus doch was immer gleich bleibt ist, dass sie extreme Anstrengungen verursachen. 
+
+== Exaustion ==
+
+Wird eine Psykraft erfolgreich eingesetzt erzeugt jeder Epicpoint einen Punkt Exaustion. Exaustion Punkte erschweren alles was ein Charakter tut. Die Exaustion Punkte bauen sich mit der Zeit ab, wenn der Charakter in einem entspannten Umfeld ist. Es ist ohne den Vorteil Selbstkontrolle nicht möglich eine Würfelkette abzubrechen, wenn eine Psykraft ausgeführt wird. Es kann also vorkommen, dass ein Charakter sich mehr verausgabt als gewünscht. Sollten die Exaustion Punkte jemals die Mentale Stärke übertreffen, wird der Charakter Ohnmächtig.
