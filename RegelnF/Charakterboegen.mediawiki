@@ -1,5 +1,5 @@
 = Charakterbögen =
 
-[Charakterbogen als odt](files/Charakterbogen.odt)
+[CharakterBogen.odt](files/CharakterBogen.odt)
 
-[Charakterbogen als pdf](files/Charakterbogen.pdf)
+[CharakterBogen.pdf](files/CharakterBogen.pdf)
