@@ -6,4 +6,4 @@ Hier sind Links zu verschiedenen Seiten zu Regeln
 * [[ FertigkeitenProben | FertigkeitenProben ]]
 * [[ Kampf | Kampf ]]
 * [[ RaumschiffKampf | RaumschiffKampf ]]
-* [[ PsykräfteRegeln | PsykräfteRegeln ]]
+* [[ PsykraefteRegeln | PsykräfteRegeln ]]
