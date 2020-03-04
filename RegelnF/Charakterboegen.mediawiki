@@ -1,5 +1,7 @@
 = Charakterbögen =
 
-[CharakterBogen.odt](files/CharakterBogen.odt)
+[CharakterBogen.odt](files/CharakterBogen.odt  "File not found")
 
-[CharakterBogen.pdf](files/CharakterBogen.pdf)
+[CharakterBogen.pdf](files/CharakterBogen.pdf "File not found")
+
+[[files/CharakterBogen.odt | CharakterBogen als pdf]]
